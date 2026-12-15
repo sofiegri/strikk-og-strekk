@@ -1,0 +1,26 @@
+import { useState } from "react";
+import "./App.css";
+
+function Pinnestorrelse() {
+  const [fasthet, setFasthet] = useState("");
+  const forslag =  Number(fasthet) >= 26 ? "Prøv pinne 2.5-3.0 mm" :
+                   Number(fasthet) >= 22 ? "Prøv pinne 3.5-4.0 mm" : 
+                   Number(fasthet) >= 18 ? "Prøv pinne 4.5-5.0 mm":
+                   "Prøv pinne 5.5 mm eller større";
+   
+  return (
+    <>
+      <label htmlFor="fasthet"> Strikkefasthet (masker per 10 cm) </label>
+      <input
+        id="fasthet"
+        type="number"
+        placeholder="f.eks 22"
+        value={fasthet}
+        onChange={(e) => setFasthet(e.target.value)}
+      />
+
+      <p> {Number(fasthet) > 0 ? forslag : "Fyll inn feltet"} </p>
+    </>
+  );
+}
+export default Pinnestorrelse;
