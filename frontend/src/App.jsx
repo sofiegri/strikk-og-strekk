@@ -8,21 +8,45 @@ import TovingKalkulator from './TovingKalkulator.jsx'
 function App() {
 const [valg, setValg] = useState("");
   return (
-    <>
-        <div>
-          <h1>Strikkekalkulator</h1>    
+    <div className="side">
+      <div className="panel">
+        
+        {/*overskrift*/}
+        <h1>Strikkekalkulator</h1>  
+
+        {/*bokser med kalkulatorer*/}
+         {/*Garnmengde*/}
+        <div className="rutenett">
+          <button className="kort" onClick={() => setValg("garnmengde")}> 
+            <h2>Garnmengde</h2>
+            <p>Hvor mange nøster trenger du?</p>
+          </button>
+
+           {/*Pinnestørrelse*/}
+          <button className="kort" onClick={() => setValg("pinnestørrelse")}> 
+            <h2>Pinnestørrelse </h2>
+            <p>Hvilken pinne trenger du for å få riktig strikkefasthet?</p>
+          </button>
+
+           {/* Størrelsejustering*/}
+          <button className="kort" onClick={() => setValg("størrelsejustering")}>
+            <h2> Størrelsejustering </h2>
+            <p> Regner ut hvor mange masker du skal legge opp. </p>
+          </button>
+
+           {/*Toving*/}
+          <button className="kort" onClick={() => setValg("tovingkalkulator")}> 
+            <h2>Tovingskalkulator </h2>
+            <p>Finn ut hvor mye plagget krymper når det toves. </p>
+          </button>
         </div>
 
-        <button onClick={() => setValg("garnmengde")}> Garnmengde </button>
-        <button onClick={() => setValg("pinnestørrelse")}> Pinnestørrelse </button>
-        <button onClick={() => setValg("størrelsejustering")}> Størrelsejustering </button>
-        <button onClick={() => setValg("tovingkalkulator")}> Tovingskalkulator </button>
         {valg === "garnmengde" && <Garnmengde/>}
         {valg === "pinnestørrelse" && <Pinnestorrelse/>}
         {valg === "størrelsejustering" && <StorrelseJustering/>}
         {valg === "tovingkalkulator" && <TovingKalkulator/>}
-
-     </>
+     </div>
+    </div>
   )
 }  
 export default App
