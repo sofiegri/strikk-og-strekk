@@ -7,7 +7,8 @@ function StorrelseJustering() {
   const masker = Math.round(Number(onsketBredde) / 10 * Number(storrelseFasthet));
 
   return (
-    <>
+    <div className="kalkulator">
+      <h2>Størrelsejustering</h2>  
       <label htmlFor="onsketBredde"> Ønsket bredde (cm):</label>
       <input
         id="onsketBredde"
@@ -34,7 +35,7 @@ function StorrelseJustering() {
           "Fyll inn begge feltene"
         )}
       </p>
-    </>
+    </div>
   )
 }
 export default StorrelseJustering;

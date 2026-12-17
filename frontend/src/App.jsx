@@ -17,25 +17,25 @@ const [valg, setValg] = useState("");
         {/*bokser med kalkulatorer*/}
          {/*Garnmengde*/}
         <div className="rutenett">
-          <button className="kort" onClick={() => setValg("garnmengde")}> 
+          <button className={valg === "garnmengde" ? "kort valgt" : "kort"} onClick={() => setValg("garnmengde")}> 
             <h2>Garnmengde</h2>
             <p>Hvor mange nøster trenger du?</p>
           </button>
 
            {/*Pinnestørrelse*/}
-          <button className="kort" onClick={() => setValg("pinnestørrelse")}> 
+          <button className={valg === "pinnestørrelse" ? "kort valgt" : "kort"} onClick={() => setValg("pinnestørrelse")}> 
             <h2>Pinnestørrelse </h2>
             <p>Hvilken pinne trenger du for å få riktig strikkefasthet?</p>
           </button>
 
            {/* Størrelsejustering*/}
-          <button className="kort" onClick={() => setValg("størrelsejustering")}>
+          <button className={valg === "størrelsejustering" ? "kort valgt" : "kort"} onClick={() => setValg("størrelsejustering")}>
             <h2> Størrelsejustering </h2>
             <p> Regner ut hvor mange masker du skal legge opp. </p>
           </button>
 
            {/*Toving*/}
-          <button className="kort" onClick={() => setValg("tovingkalkulator")}> 
+          <button className={valg === "tovingkalkulator" ? "kort valgt" : "kort"} onClick={() => setValg("tovingkalkulator")}> 
             <h2>Tovingskalkulator </h2>
             <p>Finn ut hvor mye plagget krymper når det toves. </p>
           </button>

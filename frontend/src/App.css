@@ -12,10 +12,15 @@
   margin: 0 auto;  
 }
 
+.panel h1 {
+  text-align: center;
+}
+
 .rutenett {
   display: grid; 
   grid-template-columns: repeat(2, 1fr) ;
   gap: 10px ; 
+  margin-bottom: 20px ;
 }
 
 .kort {
@@ -28,4 +33,17 @@
 }
  .kort p {
   color: var(--beskrivelse);
+}
+
+.kort.valgt {
+  background: var(--valgt);
+  color: var(--valgt-tekst);
+}
+
+.kort.valgt p {
+  color: var(--valgt-tekst);
+}
+
+.kalkulator h2 {
+  font-size: 1.2rem;
 }

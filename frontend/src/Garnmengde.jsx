@@ -7,7 +7,8 @@ function Garnmengde() {
   const total = Math.ceil(Number(oppskriftVekt) / Number(nosteVekt));
 
   return (
-    <>
+    <div className="kalkulator">
+      <h2> Garnmengde</h2> 
       <label htmlFor="nostevekt"> Nøstevekt (gram)</label>
       <input
         id="nostevekt"
@@ -32,7 +33,7 @@ function Garnmengde() {
           "Fyll inn begge feltene"
         )}
       </p>
-    </>
+    </div>
   );
 }
 export default Garnmengde;

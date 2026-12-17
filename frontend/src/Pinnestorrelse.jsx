@@ -9,7 +9,8 @@ function Pinnestorrelse() {
                    "Prøv pinne 5.5 mm eller større";
    
   return (
-    <>
+    <div className="kalkulator">
+      <h2> Pinnestørrelse</h2>
       <label htmlFor="fasthet"> Strikkefasthet (masker per 10 cm) </label>
       <input
         id="fasthet"
@@ -20,7 +21,7 @@ function Pinnestorrelse() {
       />
 
       <p> {Number(fasthet) > 0 ? forslag : "Fyll inn feltet"} </p>
-    </>
+    </div>
   );
 }
 export default Pinnestorrelse;

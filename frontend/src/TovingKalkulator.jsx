@@ -7,7 +7,8 @@ const lengde = Number(forToving) * 0.85
 const etter = lengde.toFixed(1)
       
   return (
-    <>
+    <div className="kalkulator">
+      <h2>Tovingskalkulator</h2>  
       <label htmlFor="forToving"> Lengde før toving (cm)</label>
       <input
         id="forToving"
@@ -25,7 +26,7 @@ const etter = lengde.toFixed(1)
           "Fyll inn feltet"
         )}
          </p>
-    </>
+    </div>
   );
 }
 export default TovingKalkulator;

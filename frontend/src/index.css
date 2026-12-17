@@ -4,8 +4,8 @@
   --bakgrunn: #eef1f5;
   --tekst: #08060d; 
   --beskrivelse: #5e5b5b;
-  --shadow:
-    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+  --valgt: rgb(145, 145, 250);
+  --valgt-tekst: #08060d;
 
   --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
   --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
@@ -30,9 +30,9 @@
      --kant: #757575;
      --bakgrunn: #16171d;
      --tekst: #fff; 
-     --beskrivelse: #5e5b5b;
-     --shadow:
-      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+     --beskrivelse: #b0b0b0;
+     --valgt: rgb(107, 107, 253); 
+     --valgt-tekst: #08060d; 
   }
 }
 
