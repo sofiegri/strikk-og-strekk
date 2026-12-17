@@ -6,6 +6,7 @@
   --beskrivelse: #5e5b5b;
   --valgt: rgb(145, 145, 250);
   --valgt-tekst: #08060d;
+  --plassholder: #a1a0a0;
 
   --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
   --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
@@ -33,6 +34,7 @@
      --beskrivelse: #b0b0b0;
      --valgt: rgb(107, 107, 253); 
      --valgt-tekst: #08060d; 
+     --plassholder:#a1a0a0; 
   }
 }
 

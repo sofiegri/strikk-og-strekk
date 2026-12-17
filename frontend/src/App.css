@@ -31,7 +31,7 @@
   text-align: left;
   cursor: pointer; 
 }
- .kort p {
+.kort p {
   color: var(--beskrivelse);
 }
 
@@ -46,4 +46,36 @@
 
 .kalkulator h2 {
   font-size: 1.2rem;
+}
+
+.kalkulator label{
+  display: block;
+  font-weight: bold ;
+  text-align: left;
+  
+} 
+
+.kalkulator label, .kalkulator input {
+  margin: 10px;
+  font-size: 0.8rem;
+}
+
+.kalkulator input {
+  display: block;
+  padding: 5px; 
+  border: 1px solid var(--kant);
+  border-radius: 10px;
+}
+
+.kalkulator input::placeholder {
+  color: var(--plassholder);
+}
+
+.kalkulator p {
+  margin: 10px;
+  padding: 5px; 
+  border-bottom: 2px solid var(--valgt);
+  color: var(--tekst); 
+  font-weight: bold;
+  font-size: 1rem;
 }
