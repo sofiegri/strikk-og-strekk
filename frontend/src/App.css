@@ -79,3 +79,25 @@
   font-weight: bold;
   font-size: 1rem;
 }
+
+.logo {
+  font-family: "Italianno", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 2rem;
+  color: var(--tekst);
+  text-decoration: none; 
+}
+
+ .meny ul {
+  display: flex;
+  list-style: none;
+  gap: 10px;
+  justify-content: flex-end;
+
+}
+
+.meny a {
+  color: var(--tekst);
+  text-decoration: none; 
+}
