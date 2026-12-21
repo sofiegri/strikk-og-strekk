@@ -10,7 +10,7 @@ function Pinnestorrelse() {
    
   return (
     <div className="kalkulator">
-      <h2> Pinnestørrelse:</h2>
+      <h2> Pinnestørrelse</h2>
       <p className="beskrivelse"> Regner ut anbefalt pinnestørrelse til strikkefastheten.</p> 
       <label htmlFor="fasthet"> Strikkefasthet (masker per 10 cm) </label>
       <input

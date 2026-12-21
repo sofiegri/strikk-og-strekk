@@ -8,7 +8,7 @@ function Garnmengde() {
 
   return (
     <div className="kalkulator">
-      <h2> Garnmengde:</h2>
+      <h2> Garnmengde</h2>
       <p className="beskrivelse">Regner ut hvor mange nøster du trenger til oppskriften.</p> 
       <label htmlFor="nostevekt"> Nøstevekt (gram)</label>
       <input

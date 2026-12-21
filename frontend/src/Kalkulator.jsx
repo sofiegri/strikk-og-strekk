@@ -3,6 +3,7 @@ import Garnmengde from "./Garnmengde.jsx";
 import Pinnestorrelse from "./Pinnestorrelse.jsx";
 import StorrelseJustering from "./StorrelseJustering.jsx";
 import TovingKalkulator from "./TovingKalkulator.jsx";
+import AvviksKalkulator from "./AvviksKalkulator.jsx";
 
 function Kalkulator() {
   const [valg, setValg] = useState("");
@@ -20,9 +21,7 @@ function Kalkulator() {
               onClick={() => setValg("garnmengde")}
             >
               <h2>Garnmengde</h2>
-    
-            
-             
+  
             </button>
 
             {/*Pinnestørrelse*/}
@@ -51,12 +50,22 @@ function Kalkulator() {
               <h2>Tovingskalkulator </h2>
               {/* <p>Finn ut hvor mye plagget krymper når det toves. </p> */}
             </button>
+
+            {/*Avvikskalkulator*/}
+            <button
+              className={valg === "avvikskalkulator" ? "kort valgt" : "kort"}
+              onClick={() => setValg("avvikskalkulator")}
+            >
+              <h2> Avvikskalkulator</h2>
+            </button>
+
           </div>
           <div className="visning">
             {valg === "garnmengde" && <Garnmengde />}
             {valg === "pinnestørrelse" && <Pinnestorrelse />}
             {valg === "størrelsejustering" && <StorrelseJustering />}
             {valg === "tovingkalkulator" && <TovingKalkulator />}
+            {valg === "avvikskalkulator" && <AvviksKalkulator/>}
           </div>
         </div>
       </div>
