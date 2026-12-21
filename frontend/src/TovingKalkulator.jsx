@@ -8,7 +8,8 @@ const etter = lengde.toFixed(1)
       
   return (
     <div className="kalkulator">
-      <h2>Tovingskalkulator</h2>  
+      <h2>Tovingskalkulator:</h2> 
+      <p className="beskrivelse"> Regner ut hvor mange cm plagget krymper etter toving.</p>
       <label htmlFor="forToving"> Lengde før toving (cm)</label>
       <input
         id="forToving"
@@ -18,10 +19,10 @@ const etter = lengde.toFixed(1)
         onChange={(e) => setForToving(e.target.value)}
       />
     
-        <p>
+        <p className="resultat">
          {" "}
          {Number(forToving) > 0 ? (
-        <> Lengden på plagget etter toving: {etter} cm </>
+        <> Lengden på plagget etter toving blir ca {etter} cm </>
         ) : (
           "Fyll inn feltet"
         )}

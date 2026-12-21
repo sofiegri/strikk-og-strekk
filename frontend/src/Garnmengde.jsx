@@ -8,7 +8,8 @@ function Garnmengde() {
 
   return (
     <div className="kalkulator">
-      <h2> Garnmengde</h2> 
+      <h2> Garnmengde:</h2>
+      <p className="beskrivelse">Regner ut hvor mange nøster du trenger til oppskriften.</p> 
       <label htmlFor="nostevekt"> Nøstevekt (gram)</label>
       <input
         id="nostevekt"
@@ -25,10 +26,13 @@ function Garnmengde() {
         value={oppskriftVekt}
         onChange={(e) => setOppskriftVekt(e.target.value)}
       />
-      <p>
+
+      
+      <p className="resultat">
         {" "}
         {Number(nosteVekt) > 0 && Number(oppskriftVekt) > 0 ? (
-          <> Antall garnnøster: {total} </>
+          
+          <> Da trenger du {total} garnnøster til det prosjektet. </>
         ) : (
           "Fyll inn begge feltene"
         )}

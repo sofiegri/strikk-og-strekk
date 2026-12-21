@@ -10,7 +10,8 @@ function Pinnestorrelse() {
    
   return (
     <div className="kalkulator">
-      <h2> Pinnestørrelse</h2>
+      <h2> Pinnestørrelse:</h2>
+      <p className="beskrivelse"> Regner ut anbefalt pinnestørrelse til strikkefastheten.</p> 
       <label htmlFor="fasthet"> Strikkefasthet (masker per 10 cm) </label>
       <input
         id="fasthet"
@@ -19,8 +20,9 @@ function Pinnestorrelse() {
         value={fasthet}
         onChange={(e) => setFasthet(e.target.value)}
       />
-
-      <p> {Number(fasthet) > 0 ? forslag : "Fyll inn feltet"} </p>
+      
+      <p className="resultat"> {Number(fasthet) > 0 ? forslag : "Fyll inn feltet"} </p>
+      
     </div>
   );
 }

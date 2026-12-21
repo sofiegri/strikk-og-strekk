@@ -8,7 +8,8 @@ function StorrelseJustering() {
 
   return (
     <div className="kalkulator">
-      <h2>Størrelsejustering</h2>  
+      <h2>Størrelsejustering:</h2>  
+      <p className="beskrivelse">Regner ut hvor mange masker du skal legge opp til ønsket størrelse.</p> 
       <label htmlFor="onsketBredde"> Ønsket bredde (cm):</label>
       <input
         id="onsketBredde"
@@ -27,10 +28,10 @@ function StorrelseJustering() {
         onChange={(e) => setStorrelseFasthet(e.target.value)}
       />
 
-      <p>
+      <p className="resultat">
         {" "}
         {Number(onsketBredde) > 0 && Number(storrelseFasthet) > 0 ? (
-          <> Antall masker: {masker} </>
+          <> For å få den størrelsen skal du legge opp {masker} masker. </>
         ) : (
           "Fyll inn begge feltene"
         )}
