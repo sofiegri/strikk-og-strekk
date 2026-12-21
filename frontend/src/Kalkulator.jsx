@@ -4,6 +4,7 @@ import Pinnestorrelse from "./Pinnestorrelse.jsx";
 import StorrelseJustering from "./StorrelseJustering.jsx";
 import TovingKalkulator from "./TovingKalkulator.jsx";
 import AvviksKalkulator from "./AvviksKalkulator.jsx";
+import KompatibilitetsSjekk from "./KompatibilitetsSjekk.jsx";
 
 function Kalkulator() {
   const [valg, setValg] = useState("");
@@ -59,6 +60,14 @@ function Kalkulator() {
               <h2> Avvikskalkulator</h2>
             </button>
 
+             {/*Kompatibilitetssjekk*/}
+            <button
+              className={valg === "kompatibilitetssjekk" ? "kort valgt" : "kort"}
+              onClick={() => setValg("kompatibilitetssjekk")}
+            >
+              <h2>  Kompatibilitetssjekk</h2>
+            </button>
+            
           </div>
           <div className="visning">
             {valg === "garnmengde" && <Garnmengde />}
@@ -66,6 +75,7 @@ function Kalkulator() {
             {valg === "størrelsejustering" && <StorrelseJustering />}
             {valg === "tovingkalkulator" && <TovingKalkulator />}
             {valg === "avvikskalkulator" && <AvviksKalkulator/>}
+            {valg === "kompatibilitetssjekk" && <KompatibilitetsSjekk/>}
           </div>
         </div>
       </div>
