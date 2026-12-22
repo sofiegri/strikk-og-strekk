@@ -108,3 +108,30 @@
   color: var(--tekst);
   text-decoration: none; 
 }
+
+.tittelrad {
+  display: flex;
+  gap:15px; 
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.forklaring h3 {
+  font-size: 0.8rem;
+}
+
+.forklaring p {
+  font-size: 0.8rem;
+  
+}
+
+.forklaring {
+  width: 100%;
+  border-radius: 10px;
+  padding: 5px;
+  border: 2px solid var(--valgt);
+}
+
+.forklaring strong {
+  color: var(--fagord); 
+}

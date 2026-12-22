@@ -1,5 +1,6 @@
 import { useState } from "react";
 import "./App.css";
+import Info from "./Info";
 
 function Pinnestorrelse() {
   const [fasthet, setFasthet] = useState("");
@@ -10,7 +11,17 @@ function Pinnestorrelse() {
    
   return (
     <div className="kalkulator">
-      <h2> Pinnestørrelse</h2>
+      <div className="tittelrad">
+        <h2> Pinnestørrelse </h2>
+        <Info>
+          <p>
+            {" "}
+            <strong> Hva er strikkefasthet? </strong> Det er hvor mange masker i
+            bredden og omganger i høyden du får på 10 × 10 cm.{" "}
+          </p>
+          
+        </Info>
+      </div>
       <p className="beskrivelse"> Regner ut anbefalt pinnestørrelse til strikkefastheten.</p> 
       <label htmlFor="fasthet"> Strikkefasthet (masker per 10 cm) </label>
       <input

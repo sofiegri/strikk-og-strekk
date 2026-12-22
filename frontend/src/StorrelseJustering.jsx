@@ -1,5 +1,6 @@
 import { useState } from "react";
 import "./App.css";
+import Info from "./Info";
 
 function StorrelseJustering() {
   const [onsketBredde, setOnsketBredde] = useState("");
@@ -8,7 +9,23 @@ function StorrelseJustering() {
 
   return (
     <div className="kalkulator">
-      <h2>Størrelsejustering</h2>  
+       <div className="tittelrad">
+        <h2> Størrelsejustering </h2>
+        <Info>
+          <p>
+            {" "}
+            <strong> Hva menes med ønsket bredde? </strong> Det er hvor bredt du øsnker at plagget skal være. 
+            For eksempel at et teppe skal være 200 cm bredt. {" "}
+          </p>
+          <p>
+            {" "}
+            <strong> Hva er strikkefasthet? </strong> Det er hvor mange masker i
+            bredden og omganger i høyden du får på 10 × 10 cm. 
+            Strikkefastheten brukes til å justere hvor mange masker du skal legge opp for å få riktig størrelse{" "}
+          </p>
+        </Info>
+      </div>
+      
       <p className="beskrivelse">Regner ut hvor mange masker du skal legge opp til ønsket størrelse.</p> 
       <label htmlFor="onsketBredde"> Ønsket bredde (cm):</label>
       <input

@@ -67,6 +67,10 @@ function Kalkulator() {
             >
               <h2>  Kompatibilitetssjekk</h2>
             </button>
+
+
+            {/*Info knapp */}
+            
             
           </div>
           <div className="visning">

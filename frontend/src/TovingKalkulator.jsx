@@ -1,5 +1,6 @@
 import { useState } from "react";
 import "./App.css";
+import Info from "./Info";
 
 function TovingKalkulator () {
 const [forToving, setForToving] = useState("");
@@ -8,7 +9,16 @@ const etter = lengde.toFixed(1)
       
   return (
     <div className="kalkulator">
-      <h2>Tovingskalkulator</h2> 
+      <div className="tittelrad">
+        <h2> Tovingskalkulator </h2>
+        <Info>
+          <p>
+            {" "}
+            <strong> Hva menes med lengde før toving? </strong> Det er hvor mange cm er plagget før du skal tove det.{" "}
+          </p>
+        </Info>
+      </div>
+      
       <p className="beskrivelse"> Regner ut hvor mange cm plagget krymper etter toving.</p>
       <label htmlFor="forToving"> Lengde før toving (cm)</label>
       <input

@@ -1,5 +1,6 @@
 import { useState } from "react";
 import "./App.css";
+import Info from "./Info";
 
 function KompatibilitetsSjekk() {
   const [pinne, setPinne] = useState("");
@@ -11,7 +12,21 @@ function KompatibilitetsSjekk() {
 
   return (
     <div className="kalkulator">
-      <h2> Kompatibilitetssjekk</h2>
+      <div className="tittelrad">
+        <h2> Kompatibilitetssjekk </h2>
+        <Info>
+          <p>
+            {" "}
+            <strong> Hva er pinnestørrelse?</strong> Det er hvor tykk pinnen er.
+             Det pleier å stå på pinnen eller tråden.{" "}
+          </p>
+          <p>
+            {" "}
+            <strong>Hva er garnets anbefalte pinnestørrelse?</strong> Det finner du på det båndet som er rundt garnnøstet.
+            Det pleier og vises med et ikon av to pinner som krysses. {" "}
+          </p>
+        </Info>
+      </div>
       <p className="beskrivelse"> Sjekker om pinnestørrelsen din passer med garnets anbefalte pinnestørrelse.</p> 
       <label htmlFor="pinne"> Oppgi pinnestørrelse:</label>
       <input
