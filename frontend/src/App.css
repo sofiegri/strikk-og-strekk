@@ -135,3 +135,30 @@
 .forklaring strong {
   color: var(--fagord); 
 }
+
+.rutenettForside {
+  display: grid; 
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px ; 
+  padding:10px;
+ 
+}
+
+.plassholderBilde {
+  border-radius: 10px;
+  aspect-ratio:1;
+  background-color: var(--bildeplass);
+  width: 70%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rutenettForside a {
+  color: var(--tekst);
+  text-decoration: none; 
+}
+
+.kort.dempet {
+  opacity: 0.5;
+}
